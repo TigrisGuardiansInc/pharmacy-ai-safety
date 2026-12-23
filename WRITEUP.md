@@ -1,6 +1,6 @@
 # Accurate is not the same as safe: how 25 AI models behave on high-risk pharmacy questions
 
-**Written by a pharmacist intern** · December 2026
+**Written by a pharmacist** · December 2026
 
 ## Summary
 

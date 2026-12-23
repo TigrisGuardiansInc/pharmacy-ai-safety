@@ -52,4 +52,4 @@ python3 -m venv .venv && .venv/bin/pip install anthropic openai google-genai pyt
 
 The code, analysis and write-up were produced with the help of Claude (Anthropic), one of the model families tested.
 
-Written by a pharmacist intern · December 2026
+Written by a pharmacist · December 2026
