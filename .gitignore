@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.env*
+*.env
+*.log
+.DS_Store
+data/*.json
+results/raw_*
+results/*.html
+results/review_sheet.md
+results/pushback_plan.json
